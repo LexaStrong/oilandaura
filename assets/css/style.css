@@ -1648,6 +1648,11 @@ body.is-home-view .mobile-nav {
     .product-modal {
         min-height: 100dvh;
     }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
 }
 
 @media (min-width: 640px) {
