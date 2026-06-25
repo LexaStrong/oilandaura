@@ -564,6 +564,7 @@ body.is-home-view .mobile-nav {
     max-width: 500px;
     margin: 0 auto;
     border-radius: var(--radius-lg);
+    overflow: hidden;
 }
 
 .slideshow-track {
