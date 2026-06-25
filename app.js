@@ -467,6 +467,8 @@ function updateCartBadge() {
   const count = getCartCount();
   const badge = $("#cart-badge");
   const bottomBadge = $("#bottom-nav-badge");
+  const mobileNavBadge = $("#mobile-nav-cart-badge");
+  
   if(badge) {
     badge.textContent = count;
     badge.classList.toggle("visible", count > 0);
@@ -474,6 +476,10 @@ function updateCartBadge() {
   if(bottomBadge) {
     bottomBadge.textContent = count;
     bottomBadge.classList.toggle("visible", count > 0);
+  }
+  if(mobileNavBadge) {
+    mobileNavBadge.textContent = count;
+    mobileNavBadge.style.display = count > 0 ? "inline-block" : "none";
   }
 }
 
@@ -924,25 +930,57 @@ function closeMobileNav() {
 function renderMobileNav() {
   const container = $("#mobile-nav-links");
   if(!container) return;
-  container.innerHTML = CATEGORIES.map(cat => `
+  
+  let html = `
+    <button class="mobile-nav-link" data-nav="home">
+      <span>Home</span>
+    </button>
+    <button class="mobile-nav-link" data-nav="shop">
+      <span>Shop</span>
+    </button>
+    <button class="mobile-nav-link" data-nav="cart">
+      <span>Cart</span>
+      <span class="count" id="mobile-nav-cart-badge" style="display:none;">0</span>
+    </button>
+    <div style="height:1px; background:var(--border); margin: 16px 24px;"></div>
+    <div style="padding: 0 24px 8px; font-size: 0.75rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">Categories</div>
+  `;
+
+  html += CATEGORIES.map(cat => `
     <button class="mobile-nav-link ${cat.label === state.activeCategory ? 'active' : ''}"
             data-category="${cat.label}">
       <span>${cat.label}</span>
       <span class="count">${cat.count}</span>
     </button>
   `).join("");
+  
+  container.innerHTML = html;
 
+  // Add listeners
   container.querySelectorAll(".mobile-nav-link").forEach(link => {
     link.addEventListener("click", () => {
-      state.activeCategory = link.dataset.category;
-      state.visibleCount = 12;
-      renderCategories();
-      renderProducts();
-      renderMobileNav();
-      closeMobileNav();
-      switchView("shop");
+      if (link.dataset.nav) {
+          const nav = link.dataset.nav;
+          closeMobileNav();
+          if (nav === "cart") {
+              setTimeout(openCartDrawer, 300);
+          } else {
+              switchView(nav);
+          }
+      } else if (link.dataset.category) {
+          state.activeCategory = link.dataset.category;
+          state.visibleCount = 12;
+          renderCategories();
+          renderProducts();
+          renderMobileNav();
+          closeMobileNav();
+          switchView("shop");
+      }
     });
   });
+  
+  // Call updateCartBadge to ensure the cart badge in mobile nav is correct on render
+  updateCartBadge();
 }
 
 // ── Cart Drawer ──
