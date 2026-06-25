@@ -1,0 +1,288 @@
+[
+  {
+    "id": "e032b944",
+    "name": "Perfume oils",
+    "price": 35,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/e9e8c8d8-5daf-414e-b442-536ddb7bcf55/0812x0yM40mLM2HStx9RkSKEHsY30dhf4p9beZcw.jpeg",
+    "variants": {
+      "size": [
+        "6ml"
+      ]
+    }
+  },
+  {
+    "id": "2f5ecd74",
+    "name": "Ur way",
+    "price": 160,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/db8925da-11ec-4bb1-a564-4cf33b98efb5/otahkXx17ejFv9RbvRXEz1LHxXwqiHRycgA5agv8.jpeg",
+    "variants": {
+      "size": [
+        "100ml"
+      ]
+    }
+  },
+  {
+    "id": "8aeef1ac",
+    "name": "Elysia",
+    "price": 160,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/6d31ae7c-6daf-494a-8e5c-60e164e5d116/8ln2X0o3gEGc2I8J6ZjsLDVkgQVI6OhSGNiT7Ogk.jpeg",
+    "variants": {
+      "size": [
+        "100ml"
+      ]
+    }
+  },
+  {
+    "id": "7130e3aa",
+    "name": "Barakkat",
+    "price": 160,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/2f71f2bf-5fe0-4512-b148-a2f9a32d801c/Dqggl5NlTn2FWKebj0sIY7QWHihf0d2FBlXqd3rn.jpeg",
+    "variants": {
+      "size": [
+        "100ml"
+      ],
+      "color": [
+        "White",
+        "black",
+        "red"
+      ]
+    }
+  },
+  {
+    "id": "a378a47f",
+    "name": "Body splash",
+    "price": 0,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/852624da-0092-4768-88fb-bcab0987f5e8/bg0HF6MMFLKUZ4vznrFVNuxsh3zmzZTTAjVQ1umM.jpeg",
+    "variants": {
+      "size": [
+        "50ml"
+      ],
+      "color": [
+        "pink",
+        "Red",
+        "yellow",
+        "blue",
+        "purple"
+      ]
+    }
+  },
+  {
+    "id": "5eb97cca",
+    "name": "Chilly",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/bbe0321e-c85b-41d6-8323-473412375b1e/Yl2ybqInqdzwUJgY8cEU4yxKpFrFEnbv6pJ7SK8v.jpeg",
+    "variants": {
+      "color": [
+        "white&purple",
+        "Green",
+        "Blue",
+        "White&Blue",
+        "purple"
+      ]
+    }
+  },
+  {
+    "id": "6eeabec3",
+    "name": "Tomford Noir",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/9e2e6838-bf55-4b77-90f3-02e2596ce104/Y2nDmNgvbn35bEoZMsh20S3EQx7bTmcqU2fcu5Xo.jpeg"
+  },
+  {
+    "id": "863825c9",
+    "name": "Black Opium",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/2aea3d03-9f8b-49e4-be24-27acfef96882/8iyAIHxc0yfxJHeILfzBmsOlZnlT1VkqkkTXHyFp.jpeg"
+  },
+  {
+    "id": "6d675366",
+    "name": "Chloe",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/e5948240-33e0-4fb1-a616-441f57842319/PGRk89843QUStaY9DijXl6hFYo1DxCwiayaWCThz.jpeg"
+  },
+  {
+    "id": "007aec91",
+    "name": "Lancome paris",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/8e4b5abf-b141-4da8-a155-0c4abcc0d775/DkdvwaTFDjEdoOnyFnQHBDjMHU6GMku94uEtNGci.jpeg"
+  },
+  {
+    "id": "d10eab01",
+    "name": "Versace Eros",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/b4a5b0d0-0e45-4b55-9465-ed3dfeae982e/VS5iZJX55mpmY6PYYUIFq1A2lxbDXRjgShWp0Gpz.jpeg"
+  },
+  {
+    "id": "eed639cb",
+    "name": "One Million",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/73722ea5-3b0a-4ae3-9876-d92fc1ab6610/SPP216Yl71JmhuE0JCdWwgv2KYyIuT55GcmAM5wX.jpeg"
+  },
+  {
+    "id": "943c7f81",
+    "name": "Creed aventus",
+    "price": 85,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/133a7ae8-d0b0-4dc0-aa0d-3312caab48ed/UTI4gOjBIUJSF0xWDVrAAqIn5J0kKsjLyWB6dOXq.jpeg"
+  },
+  {
+    "id": "7b68ec36",
+    "name": "Ophelia",
+    "price": 160,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/13d95725-206d-4bf4-a813-463fb5019709/ohsVG2KfAE63UwMJ3joEhvWwbkdhbBxzqRouoM34.jpeg"
+  },
+  {
+    "id": "3d1dde96",
+    "name": "Elysia vanilla",
+    "price": 170,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/25b59c66-ef10-46da-a675-2e677d348ebf/8KWoDtK0ltxF87RUgYqTAvdLQNnW904oFkwYwhz9.jpeg"
+  },
+  {
+    "id": "ef0473e8",
+    "name": "After effect(suBlume 50ml)",
+    "price": 90,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/7a443617-67eb-4b8e-a4be-7f8b411ab183/MpgJBsmvIPuQxuuxLaJl92flygVZ7XA2qgCGPfbQ.jpeg"
+  },
+  {
+    "id": "8f24bf44",
+    "name": "Mousuf",
+    "price": 180,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/e100a6e4-2cc3-4005-ab8f-46d9f109f70e/1bSGXK8SALAAZRITKIBsvFusQmQtkPTiG6wnMkTg.jpeg"
+  },
+  {
+    "id": "3ebc8f09",
+    "name": "Yara",
+    "price": 310,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/4286f0c7-e25b-4bfb-8164-ac51b3d5316c/lffW8F24fZB6O368hQO9eZiQdMB3BTgTbzV0C181.jpeg"
+  },
+  {
+    "id": "236c7e6e",
+    "name": "Rococo",
+    "price": 140,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/ab21eb94-af81-4c41-a3be-f90c0041833d/9T1V4qdv7c5g2BpK12x1B4RnPDEh9SAPN5tbyRqj.jpeg"
+  },
+  {
+    "id": "a10c042a",
+    "name": "Sublime- Lataffa",
+    "price": 310,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/9afdcca4-174f-45af-8d26-8da5a18b7e45/tal1eONfJI8Pw6Laav0y4jwRSILjnlDAHOEcXVn8.jpeg"
+  },
+  {
+    "id": "7313a4e6",
+    "name": "9pm - Afnan",
+    "price": 480,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/bbbe1a0f-a722-4fa2-a7d5-c9bdc7bc2149/ZBD8Xn0TdtTNnTnhCBuWQY6A6i2L1DXI8GGE0iDn.jpeg"
+  },
+  {
+    "id": "14742c34",
+    "name": "Eclaire Empire-50ml",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/24828fd5-23cf-4a21-9604-79a0b6388a9a/0bYngBh4bpB0tiTv8WwmWhrDNLZ7HmoAhNDMAhXy.jpeg"
+  },
+  {
+    "id": "b48ef603",
+    "name": "D&G",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/32c57ec9-a9c2-47ca-a951-0b7f18fea708/JevSdq5202yqDbGknW4j2OX28PWaJvbZ9zCZ2Nvy.jpeg",
+    "variants": {
+      "size": [
+        "large",
+        "medium",
+        "XXL",
+        "Small",
+        "XL"
+      ]
+    }
+  },
+  {
+    "id": "b3cd449f",
+    "name": "Calvin Klein",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/9ae19329-e070-40f2-9fc5-40058accf14b/N9jnhTkhkxb3SmchrxDfIjJPsbMfhJSZYV8NC8NK.jpeg",
+    "variants": {
+      "size": [
+        "Small",
+        "medium",
+        "large"
+      ]
+    }
+  },
+  {
+    "id": "438a9402",
+    "name": "Tommy Hilfiger",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/df05fff8-856d-4129-8089-44895e8b9e08/08002RDvabWkCZ4k7QKZN9vaGqGLweoVcILsf7zd.jpeg",
+    "variants": {
+      "size": [
+        "XL",
+        "XXL",
+        "S",
+        "M",
+        "L",
+        "XXXL"
+      ]
+    }
+  },
+  {
+    "id": "5f400889",
+    "name": "50ml- Eclaire pink",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/3b144a77-b32f-4526-8681-c75df2348465/PsXzLrtV4xEf3kUG2hbfelAgAxhAuu9GqUTp59OT.jpeg"
+  },
+  {
+    "id": "b38893e1",
+    "name": "Romper",
+    "price": 120,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/eab23b66-3b90-4338-a3a9-297046833665/DwbuvnlMXVCZjNC7irsGT7MscQlqnSEHIZgMTESt.jpeg"
+  },
+  {
+    "id": "28adafe0",
+    "name": "Romper",
+    "price": 130,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/8133826c-98c5-4927-a7fd-009306d0916d/BXViTaEBRuKX5sY7RQohlxHrWUeA5PfQOzyi1IjJ.jpeg",
+    "variants": {
+      "size": [
+        "large",
+        "Small",
+        "extra large",
+        "medium"
+      ],
+      "color": [
+        "brown",
+        "cream",
+        "Green",
+        "black",
+        "blue",
+        "pink"
+      ]
+    }
+  },
+  {
+    "id": "0ea1927d",
+    "name": "Barries  weekend pink",
+    "price": 160,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/695e047b-9298-4f7c-86f6-5294c36904a2/ZvCAhMDnFSZj9HuvsyvdObAKZHlvtO4wCjCS8XuO.jpeg"
+  },
+  {
+    "id": "de179740",
+    "name": "Lataffa Khamrah",
+    "price": 390,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/0bcf55c1-ee5c-4061-b272-b25a10937780/or6wKwJDx12eCcyWrIcFe40FjvO5WIc41H1Inzt7.jpeg"
+  },
+  {
+    "id": "862fed0d",
+    "name": "Matelot",
+    "price": 170,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/d5cd07f4-9fc6-41e5-9082-0f4f4d3a5f52/ku3MCB6lRjFk90yk4JVxV53YoIgNZnxv38bsmNAb.jpeg"
+  },
+  {
+    "id": "fcb7d23e",
+    "name": "Club de nuit intense man",
+    "price": 470,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/9f98b7e2-79e4-4400-bfe3-9eeffd635350/W2XgFZDm9qHAsRrNFo0BxXqws4FjwQuwaDPxs2hj.jpeg"
+  },
+  {
+    "id": "e7e18320",
+    "name": "Eclaire 50ml",
+    "price": 80,
+    "image": "https://bareconnect.s3.us-east-2.amazonaws.com/21dcff69-8b20-4971-aece-62247f586712/5b2H1vUsaNizAxNcSUOgR2ay1DPTQKYIEGFsuWYv.png"
+  }
+]
